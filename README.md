@@ -5,7 +5,7 @@ The Modularity Working Group is a fixed-term, cross-SIG group chartered by the O
 - **Formed:** 2026-12-08, by TSC resolution on [o3de/tsc#160](https://github.com/o3de/tsc/issues/160) ([TSC notes](https://github.com/o3de/tsc/blob/main/meetings/notes/tsc-meeting-20261208.md))
 - **Lifespan:** 12 months from formation (to about 2027-12-08), with a TSC review at month 6. The TSC can extend it by vote.
 - **Charter:** [governance/WG Modularity Charter.md](governance/WG%20Modularity%20Charter.md)
-- **Meetings:** cadence and time to be agreed, in the #wg-modularity channel on the [O3DE Discord](https://discord.gg/Mc6jStmuMK). See [meetings](meetings/readme.md).
+- **Meetings:** cadence and time to be agreed, in the [wg-modularity voice channel](https://discord.com/channels/805939474655346758/1579980551375421450) on Discord. Async discussion happens in the [#wg-modularity channel](https://discord.com/channels/805939474655346758/1579978841248636938). See [meetings](meetings/readme.md).
 
 ## Why this group exists
 
@@ -96,7 +96,7 @@ The WG writes the code. The SIGs review it and approve it in their areas, then m
 
 ## How to engage
 
-- **Discord.** Join the #wg-modularity channel on the [O3DE Discord](https://discord.gg/Mc6jStmuMK).
+- **Discord.** Join the [O3DE Discord](https://discord.gg/Mc6jStmuMK). Async discussion is in the [#wg-modularity channel](https://discord.com/channels/805939474655346758/1579978841248636938); meetings are in the [wg-modularity voice channel](https://discord.com/channels/805939474655346758/1579980551375421450).
 - **Meetings.** Anyone can attend. Agendas are issues in this repo labeled `mtg-agenda`; add a topic by commenting on the next one. See [meetings](meetings/readme.md).
 - **Proposals.** Open an issue using one of the [templates](.github/ISSUE_TEMPLATE): a design question, an implementation step, or a process suggestion.
 - **Code.** Implementation work lands in [o3de/o3de](https://github.com/o3de/o3de) and [o3de/o3de-extras](https://github.com/o3de/o3de-extras), tagged with the `wg/modularity` label.

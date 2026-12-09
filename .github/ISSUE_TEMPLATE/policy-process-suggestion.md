@@ -13,7 +13,7 @@ assignees: ''
 
 This template should be used for any suggestion that is not based upon code or content related to the O3DE product itself. This template is for proposing new process models, approaches, or ideas to improve how the working group operates. For Schema 2.0.0 design questions, use the **Design Question** template instead.
 
-Although there is no single way to prepare a suggestion, it is generally a good idea to pursue feedback from other project members beforehand, for example by talking the idea over in the #wg-modularity channel on Discord.
+Although there is no single way to prepare a suggestion, it is generally a good idea to pursue feedback from other project members beforehand, for example by talking the idea over in the [#wg-modularity channel](https://discord.com/channels/805939474655346758/1579978841248636938) on Discord.
 
 # ----- DELETE EVERYTHING FROM THE TOP TO THE SUMMARY LINE BELOW WHEN USING TEMPLATE ----- #
 

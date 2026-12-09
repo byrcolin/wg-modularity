@@ -2,7 +2,7 @@
 
 ## Meetings
 
-WG-Modularity's meeting cadence and time are still to be agreed. Meetings will be held in the #wg-modularity channel on the [O3DE Discord](https://discord.gg/Mc6jStmuMK). Once set, the time will be recorded here and on the O3DE community calendar.
+Meetings are held in the [wg-modularity voice channel](https://discord.com/channels/805939474655346758/1579980551375421450) on Discord. The cadence and time are still to be agreed; once set, they will be recorded here and on the O3DE community calendar. Between meetings, the WG talks async in the [#wg-modularity channel](https://discord.com/channels/805939474655346758/1579978841248636938).
 
 Future meetings are held based on the [agendas on GitHub](https://github.com/o3de/wg-modularity/issues?q=is%3Aopen+label%3Amtg-agenda).
 

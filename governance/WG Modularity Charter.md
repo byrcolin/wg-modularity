@@ -150,7 +150,7 @@ Review capacity is the project's main bottleneck. The WG asks each affected SIG 
 
 - Repository: [o3de/wg-modularity](https://github.com/o3de/wg-modularity)
 - GitHub team: `@o3de/wg-modularity`, maintained by the leadership team
-- Discord: #wg-modularity on the [O3DE Discord](https://discord.gg/Mc6jStmuMK)
+- Discord: [#wg-modularity](https://discord.com/channels/805939474655346758/1579978841248636938) for async discussion, [wg-modularity voice channel](https://discord.com/channels/805939474655346758/1579980551375421450) for meetings
 - Issues / PRs: [issues](https://github.com/o3de/wg-modularity/issues), [pull requests](https://github.com/o3de/wg-modularity/pulls)
 - Label: `wg/modularity` on o3de/o3de, o3de/o3de-extras and o3de/rfcs
 - Meeting agendas & notes: [meetings](../meetings/readme.md)
@@ -191,7 +191,7 @@ Each affected SIG can name one liaison, so the plan reflects how each SIG works 
 
 * GitHub repository `o3de/wg-modularity` for notes, the canonical copies of the RFC drafts, the implementation plan and decision records.
 * GitHub team `@o3de/wg-modularity`, maintained by the leadership team.
-* A #wg-modularity Discord channel.
+* The [#wg-modularity](https://discord.com/channels/805939474655346758/1579978841248636938) text channel and [wg-modularity](https://discord.com/channels/805939474655346758/1579980551375421450) voice channel on Discord.
 * An entry on the O3DE community calendar.
 * A `wg/modularity` label on o3de/o3de, o3de-extras and o3de/rfcs, to tag related issues and PRs.
 * CI time for shadow validation of step PRs, coordinated with SIG-Build.

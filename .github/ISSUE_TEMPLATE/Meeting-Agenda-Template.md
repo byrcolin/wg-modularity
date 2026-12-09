@@ -9,7 +9,7 @@ assignees: ''
 ## Meeting Details
 
 - **Date/Time:** Day, Month Date, Year @ HH:MM Pacific / HH:MM CET
-- **Location:** #wg-modularity channel on the [O3DE Discord](https://discord.gg/Mc6jStmuMK)
+- **Location:** [wg-modularity voice channel](https://discord.com/channels/805939474655346758/1579980551375421450) on Discord
 - **Moderator:** TBA
 - **Note Taker:** TBA
 
