@@ -1,6 +1,6 @@
 # O3DE Modularity Working Group (WG-Modularity)
 
-The Modularity Working Group is a fixed-term, cross-SIG group chartered by the O3DE Technical Steering Committee. It plans and implements Schema 2.0.0, the replacement for the JSON descriptors that define every O3DE object (engines, projects, gems, templates and repos), then hands the result to the SIGs to maintain.
+The Modularity Working Group is a fixed-term, cross-SIG group chartered by the O3DE Technical Steering Committee. It plans and implements what was called "Schema 2.0.0" up till this point but going forward we will use "Modularity", the replacement for the JSON descriptors that define every O3DE object (engines, projects, gems, templates and repos), then hands the result to the SIGs to maintain.
 
 - **Formed:** 2026-12-08, by TSC resolution on [o3de/tsc#160](https://github.com/o3de/tsc/issues/160) ([TSC notes](https://github.com/o3de/tsc/blob/main/meetings/notes/tsc-meeting-20261208.md))
 - **Lifespan:** 12 months from formation (to about 2027-12-08), with a TSC review at month 6. The TSC can extend it by vote.
@@ -9,12 +9,12 @@ The Modularity Working Group is a fixed-term, cross-SIG group chartered by the O
 
 ## Why this group exists
 
-Schema 2.0.0 changes how O3DE objects are found, enabled, loaded, versioned and delivered. It was first proposed in [rfcs#53](https://github.com/o3de/rfcs/issues/53) in January 2024, and two detailed designs now exist:
+Modularity changes how O3DE objects are found, enabled, loaded, versioned and delivered. It was first proposed in [rfcs#53](https://github.com/o3de/rfcs/issues/53) in January 2024, and two detailed designs now exist:
 
 - **[Monorepo-First](https://gist.github.com/ericliusunniy/5ed1d4e842071584aeda9d552d4bea24)** (ericliusunniy, August 2026), also filed as [o3de#19989](https://github.com/o3de/o3de/issues/19989).
-- **[A Layered Object Model](https://gist.github.com/byrcolin/52990b0f48049820cbedab8736dd16e7)** (byrcolin, August–October 2026). It adopts most of Monorepo-First and splits Schema 2.0.0 into four RFCs (A–D).
+- **[A Layered Object Model](https://gist.github.com/byrcolin/52990b0f48049820cbedab8736dd16e7)** (byrcolin, August–October 2026). It adopts most of Monorepo-First and splits modularity into four RFCs (A–D).
 
-The two designs agree on most points. What was missing was a plan and the people to carry it out. Schema 2.0.0 touches the build system, the core runtime, platforms, releases, tools and docs, so no single SIG can drive it alone, and no SIG has the spare capacity to build it. The TSC formed a working group, which is quicker to stand up than a SIG, has a fixed purpose and lifespan, and [can work on code](https://github.com/o3de/tsc/blob/ac76c289ad18e29b5d24e70db785a64ed91e1b9b/meetings/notes/tsc-meeting-20230214.md?plain=1#L90-L91).
+The two designs agree on most points. What was missing was a plan and the people to carry it out. Modularity touches the build system, the core runtime, platforms, releases, tools and docs, so no single SIG can drive it alone, and no SIG has the spare capacity to build it. The TSC formed a working group, which is quicker to stand up than a SIG, has a fixed purpose and lifespan, and [can work on code](https://github.com/o3de/tsc/blob/ac76c289ad18e29b5d24e70db785a64ed91e1b9b/meetings/notes/tsc-meeting-20230214.md?plain=1#L90-L91).
 
 ## What WG-Modularity does
 
