@@ -11,7 +11,7 @@ assignees: ''
 
 ### When using this template, you do not have to fill out every question below. The questions are there for guidance.
 
-Use this template to raise an open question about Schema 2.0.0, a point where [Monorepo-First](https://gist.github.com/ericliusunniy/5ed1d4e842071584aeda9d552d4bea24) and [A Layered Object Model](https://gist.github.com/byrcolin/52990b0f48049820cbedab8736dd16e7) differ, or a governance question that belongs to the TSC. Check the [starting backlog](https://github.com/o3de/wg-modularity/blob/main/decisions/readme.md#starting-backlog) first. Once settled, the outcome is recorded in the [decisions](https://github.com/o3de/wg-modularity/tree/main/decisions) folder.
+Use this template to raise an open question about modularity: a point the [vision](https://github.com/o3de/wg-modularity/blob/main/plan/vision.md) or a [decision](https://github.com/o3de/wg-modularity/tree/main/decisions) leaves open, a point where the source designs ([Monorepo-First](https://gist.github.com/ericliusunniy/5ed1d4e842071584aeda9d552d4bea24), [A Layered Object Model](https://gist.github.com/byrcolin/52990b0f48049820cbedab8736dd16e7)) differ, or a governance question that belongs to the TSC. Check the [starting backlog](https://github.com/o3de/wg-modularity/blob/main/decisions/readme.md#starting-backlog) first. Once settled, the outcome is recorded in the [decisions](https://github.com/o3de/wg-modularity/tree/main/decisions) folder.
 
 # ----- DELETE EVERYTHING FROM THE TOP TO THE SUMMARY LINE BELOW WHEN USING TEMPLATE ----- #
 

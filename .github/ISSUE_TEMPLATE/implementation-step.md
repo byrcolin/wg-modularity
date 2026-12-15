@@ -22,7 +22,7 @@ Single paragraph explanation of the step.
 - [ ] Topology (monorepo layout)
 - [ ] RFC-A: objects and resolution (phases 0–2)
 - [ ] RFC-B: modules and loading (phases 3–4)
-- [ ] RFC-C: overlays and override auditing (phases 5–6)
+- [ ] RFC-C: overlays (phases 5–6)
 - [ ] RFC-D: distribution and releases (parallel track)
 - [ ] Migration
 - [ ] GUI (Project Manager replacement)
