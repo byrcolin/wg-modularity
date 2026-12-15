@@ -10,6 +10,29 @@ Raise a new question with the [design question template](../.github/ISSUE_TEMPLA
 |---|---|---|---|---|
 | | *None yet* | | | |
 
+## Proposed decisions
+
+Each record is sized for discussion and a vote at one meeting. 0001 to 0004 block everything else, so they come first. The [vision](../plan/vision.md) links to each.
+
+| # | Question | Status |
+|---|---|---|
+| [0001](0001%20-%20Repository%20topology%20and%20layout.md) | Repository topology and layout | Draft |
+| [0002](0002%20-%20Object%20identity%20and%20naming.md) | Object identity and naming | Draft |
+| [0003](0003%20-%20Versions%20and%20constraint%20grammar.md) | Versions and constraint grammar | Draft |
+| [0004](0004%20-%20Descriptor%20format%20and%20schema%20bundle.md) | Descriptor format and schema bundle | Draft |
+| [0005](0005%20-%20Discovery.md) | Discovery: what replaces `external_subdirectories` | Stub |
+| [0006](0006%20-%20Enablement.md) | Enablement | Stub |
+| [0007](0007%20-%20Dependencies%20and%20resolution.md) | Dependencies and resolution | Stub |
+| [0008](0008%20-%20Overrides.md) | Overrides | Withdrawn: replaced by sources and pins in 0013 |
+| [0009](0009%20-%20Services.md) | Services: unique and provided | Stub |
+| [0010](0010%20-%20Modules%20and%20loading.md) | Modules and loading | Stub |
+| [0011](0011%20-%20Overlays%20and%20restricted%20platforms.md) | Overlays and restricted platforms | Stub |
+| [0012](0012%20-%20Distribution.md) | Distribution | Stub |
+| [0013](0013%20-%20Materialization%20workspaces%20and%20lockfiles.md) | Materialization, workspaces and lockfiles | Stub |
+| [0014](0014%20-%20Tooling%20contract.md) | Tooling contract: CLI, MCP, GUI | Stub |
+| [0015](0015%20-%20Migration%20and%201.x%20compatibility.md) | Migration and 1.x compatibility | Stub |
+| [0016](0016%20-%20Governance.md) | Governance: where the branches and tools live, schema hosting, curation, projections | Stub |
+
 ## Starting backlog
 
 The open questions the WG starts with, from the Layered Object Model RFC (§9), the RFC threads and TSC meetings.

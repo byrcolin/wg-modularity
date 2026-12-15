@@ -60,7 +60,7 @@ Two detailed designs exist:
 **1. Bring the RFCs to a decision.**
 
 * File RFC-A to RFC-D from the Layered Object Model in o3de/rfcs as separate RFCs. RFC-A (objects and resolution) goes first, because it must stand alone and be useful even if nothing else merges.
-* Keep the Monorepo-First proposal at equal standing. Where the two designs differ, record the options and the reasoning, and let the owning SIG and the RFC process decide.
+* Treat Monorepo-First as a source design. Its ideas are adopted, reworked or dropped on merit, and each decision records which and why. Where designs differ, record the options and the reasoning, and let the owning SIG and the RFC process decide.
 * Work through the RFC's open questions (§9). See the [starting backlog](../decisions/readme.md#starting-backlog).
 
 **2. Plan the implementation.**
@@ -123,18 +123,18 @@ Review capacity is the project's main bottleneck. The WG asks each affected SIG 
 3. **Configure stays offline and repeatable.** This is a rule in both designs, and the WG treats it as fixed.
 4. **One implementation.** The CLI, the GUI and CMake share one resolution implementation, as both designs require.
 5. **Decisions are written down** in the WG repo with their reasoning, so nobody needs to have attended a meeting to follow them.
-6. **Neutrality.** The proposer wrote one of the two designs, and the reference implementation lives in Access Point Media Group repositories. To keep the WG balanced, both designs have equal standing, leadership spans several organizations, and decisions follow the owning SIG, not the author.
+6. **Neutrality.** The proposer wrote one of the two designs, and the reference implementation lives in Access Point Media Group repositories. To keep the WG balanced, every idea is judged on its merits, whatever its source; each decision records the options considered and the reasoning; leadership spans several organizations; and decisions follow the owning SIG, not the author.
 
 # Deliverables and timeline
 
 | Month | Deliverable |
 |---|---|
-| 1 | WG formed: leadership confirmed, WG repo and #wg-modularity Discord channel set up, meeting cadence set. The document trail is consolidated into the WG repo. SIG liaisons named. Monorepo-First author invited to take part. |
+| 1 | WG formed: leadership confirmed, WG repo and #wg-modularity Discord channel set up, meeting cadence set. The document trail is consolidated into the WG repo. SIG liaisons named. Monorepo-First author invited to take part (invited; has not taken part). |
 | 2 | **RFC-A** filed in o3de/rfcs, with its owning SIG agreed. **Implementation plan v1**: phases, step PRs, owners and acceptance criteria. Step 1 (monorepo layout) up for review. |
 | 3 | RFC-A decision. Step 1 reviewed with SIG-Build and SIG-Core and merged. `repo.json` pilot in o3de-extras. |
 | 3–6 | **Phases 0–2 (RFC-A) implemented**: schemas, validators, resolution and 1.x migration land as step PRs with shadow validation. RFC-B (modules and loading) and RFC-C (overlays) filed. SIG-Core ratifies the loading phase list. |
 | 6 | Midpoint review with the TSC. RFC-D (distribution) and the governance questions in scope item 6 presented to the TSC. |
-| 6–9 | **Phases 3–6 implemented**: module descriptors and loading (RFC-B), then overlays and override auditing (RFC-C). |
+| 6–9 | **Phases 3–6 implemented**: module descriptors and loading (RFC-B), then overlays (RFC-C). |
 | 9–12 | **Distribution track implemented** (RFC-D), if accepted. o3de-extras and the canonical index migrated. Project Manager replaced. User docs published. A 1.x deprecation date proposed to the TSC. Maintenance handed to the SIGs, and the WG closes. |
 
 # How progress is measured

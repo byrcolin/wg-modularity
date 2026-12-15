@@ -18,7 +18,7 @@ The two designs agree on most points. What was missing was a plan and the people
 
 ## What WG-Modularity does
 
-1. **Decide.** Take the Layered Object Model as the working baseline, keep Monorepo-First at equal standing, and bring each of RFC-A to RFC-D to a decision through the normal [o3de/rfcs](https://github.com/o3de/rfcs) process. See [rfcs](rfcs/readme.md).
+1. **Decide.** Take the Layered Object Model as the working baseline, judge Monorepo-First's ideas on merit like any other source, and bring each of RFC-A to RFC-D to a decision through the normal [o3de/rfcs](https://github.com/o3de/rfcs) process. See [rfcs](rfcs/readme.md).
 2. **Plan.** Turn the RFCs into a sequenced implementation plan, with an owner, a size and acceptance criteria for each step. See [plan](plan/readme.md).
 3. **Implement.** Write the code and land it in `development` as a series of small, reviewable step PRs. Each step is reviewed and approved by the SIGs that own the affected code.
 4. **Migrate.** Move existing users over: 1.x descriptors, o3de-extras, the canonical repo index, third-party gem authors and commercial users.
@@ -42,18 +42,18 @@ The two designs agree on most points. What was missing was a plan and the people
 3. **Configure stays offline and repeatable.** This is a rule in both designs, and the WG treats it as fixed.
 4. **One implementation.** The CLI, the GUI and CMake share one resolution implementation, as both designs require.
 5. **Decisions are written down** in this repo with their reasoning, so nobody needs to have attended a meeting to follow them.
-6. **Neutrality.** Both designs have equal standing, leadership spans several organizations, and decisions follow the owning SIG, not the author.
+6. **Neutrality.** Every idea is judged on its merits, whatever its source; each decision records the options considered and the reasoning; leadership spans several organizations; and decisions follow the owning SIG, not the author.
 
 ## Deliverables
 
 | Month | Target | Deliverable | Status |
 |---|---|---|---|
-| 1 | 2027-01 | WG formed: leadership confirmed, repo and #wg-modularity Discord channel set up, meeting cadence set. Document trail consolidated into this repo. SIG liaisons named. Monorepo-First author invited to take part. | In progress |
+| 1 | 2027-01 | WG formed: leadership confirmed, repo and #wg-modularity Discord channel set up, meeting cadence set. Document trail consolidated into this repo. SIG liaisons named. Monorepo-First author invited to take part (invited; has not taken part). | In progress |
 | 2 | 2027-02 | **RFC-A** filed in o3de/rfcs, with its owning SIG agreed. **Implementation plan v1**: phases, step PRs, owners and acceptance criteria. Step 1 (monorepo layout) up for review. | Not started |
 | 3 | 2027-03 | RFC-A decision. Step 1 reviewed with SIG-Build and SIG-Core and merged. `repo.json` pilot in o3de-extras. | Not started |
 | 3–6 | 2027-03 to 2027-06 | **Phases 0–2 (RFC-A) implemented**: schemas, validators, resolution and 1.x migration land as step PRs with shadow validation. RFC-B (modules and loading) and RFC-C (overlays) filed. SIG-Core ratifies the loading phase list. | Not started |
 | 6 | 2027-06 | Midpoint review with the TSC. RFC-D (distribution) and the governance questions presented to the TSC. | Not started |
-| 6–9 | 2027-06 to 2027-09 | **Phases 3–6 implemented**: module descriptors and loading (RFC-B), then overlays and override auditing (RFC-C). | Not started |
+| 6–9 | 2027-06 to 2027-09 | **Phases 3–6 implemented**: module descriptors and loading (RFC-B), then overlays (RFC-C). | Not started |
 | 9–12 | 2027-09 to 2027-12 | **Distribution track implemented** (RFC-D), if accepted. o3de-extras and the canonical index migrated. Project Manager replaced. User docs published. A 1.x deprecation date proposed to the TSC. Maintenance handed to the SIGs, and the WG closes. | Not started |
 
 ## Leadership
@@ -69,13 +69,13 @@ The people on the leadership team have volunteered to be responsible for the wor
 
 That's all. Being on the leadership team gives no special authority over the WG's decisions. **Anyone at all interested can participate, and their voice carries the same weight as a lead's.** When the WG votes, leads vote the same as everyone else, one voice each. The leads decide among themselves who is responsible for what.
 
-The TSC approved the WG on 2026-12-08. The leads will pick a chair and co-chair from among themselves and record the choice here; that hasn't happened yet.
+The TSC approved the WG on 2026-12-08. The leads have chosen colinb[APMG] as chair and Astin as co-chair. The chair runs meetings, keeps the paper trail and reports to the TSC; the co-chair stands in for the chair.
 
 | Discord | GitHub | Responsible for |
 |---|---|---|
-| colinb[APMG] | [byrcolin](https://github.com/byrcolin) | *TBD* |
-| Shauna [Genome Studios] | [ShaunaGordon](https://github.com/ShaunaGordon) | *TBD* |
-| Astin(Chogan) | [Astin-A](https://github.com/Astin-A) | *TBD* |
+| colinb[APMG] | [byrcolin](https://github.com/byrcolin) | Chair; SIG-Platform liaison |
+| Shauna [Genome Studios] | [ShaunaGordon](https://github.com/ShaunaGordon) | SIG-Docs-Community liaison |
+| Astin(Chogan) | [Astin-A](https://github.com/Astin-A) | Co-chair |
 
 More volunteers can join the leadership team at any later TSC meeting. No more than two leads should be from the same employer. The author of the Monorepo-First proposal is especially welcome to take a seat or join as a member.
 
@@ -87,7 +87,7 @@ The WG writes the code. The SIGs review it and approve it in their areas, then m
 |---|---|---|
 | SIG-Core | *TBD* | RFC-A and RFC-B, the engine runtime changes, and the module loading phases |
 | SIG-Build | *TBD* | CMake wiring, the manifest-driven configure, and CI for shadow validation |
-| SIG-Platform | *TBD* | Overlays and restricted platforms (RFC-C), and platform tokens for binaries |
+| SIG-Platform | colinb[APMG] | Overlays and restricted platforms (RFC-C), and platform tokens for binaries |
 | SIG-Release | *TBD* | Versioning, release lockfiles, and release cadence for distributed objects (RFC-D) |
 | SIG-UI-UX | *TBD* | The Project Manager replacement |
 | SIG-Security | *TBD* | Hash verification, registry trust and supply-chain review |
